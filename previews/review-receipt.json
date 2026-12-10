@@ -1,0 +1,123 @@
+{
+  "projection": {
+    "active_harmonic_order": 12,
+    "bounds_max": [
+      0.1536799967288971,
+      0.2222999930381775,
+      0.3732900023460388
+    ],
+    "bounds_min": [
+      -0.1536799967288971,
+      0.0020143750589340925,
+      -0.13699999451637268
+    ],
+    "camera_aspect": 1.0,
+    "camera_distance": 0.8962262272834778,
+    "camera_fit_margin": 1.0800000429153442,
+    "camera_target": [
+      0.0,
+      0.1121571809053421,
+      0.11814500391483307
+    ],
+    "colors": "canonical-SurfaceReading",
+    "field_representation": "QuantizedMesh",
+    "holo_segment_count": 32,
+    "lighting": {
+      "ambient_intensity": 0.44999998807907104,
+      "clear_color": [
+        0.3400000035762787,
+        0.3400000035762787,
+        0.3400000035762787,
+        1.0
+      ],
+      "direct_intensity": 1.7999999523162842,
+      "environment_additive_fallback_rgb": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sun_direction": [
+        0.40824830532073975,
+        0.8164966106414795,
+        0.40824830532073975
+      ]
+    },
+    "materials": "canonical-MAT1",
+    "normals": "authored",
+    "requested_camera_distance": 0.8962262272834778,
+    "screen_space_ao_available": true,
+    "screen_space_ao_radius_m": 0.05000000074505806,
+    "screen_space_ao_samples": 12,
+    "screen_space_ao_strength": 0.75,
+    "shadows_available": true,
+    "tangents": "absent-renderer-derived",
+    "texture_coordinates": "absent",
+    "triangle_count": 14280,
+    "vertex_count": 7242,
+    "vertical_tan_half_fov": 0.4142135679721832
+  },
+  "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
+  "schema": "synth.native-10d-preview/v1",
+  "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
+  "source": {
+    "bytes": 228480,
+    "path": "\\\\?\\C:\\github\\eco-intent\\tiliqua-rugosa\\dist\\tiliqua-rugosa.10d",
+    "sha256": "0bcd2dd824f0c82a1b2268ef88cbd1b79a62d82f0448c56bda24ff8e94f1bbc0"
+  },
+  "textures": {
+    "status": "no HMC supplied; renderer fallback textures may be used"
+  },
+  "views": [
+    {
+      "bytes": 144896,
+      "camera_distance_applied": 0.8962262272834778,
+      "camera_distance_requested": 0.8962262272834778,
+      "camera_pitch": 0.2800000011920929,
+      "camera_target": [
+        0.0,
+        0.1121571809053421,
+        0.11814500391483307
+      ],
+      "camera_yaw": 0.7200000286102295,
+      "file": "three-quarter-view-assumed.png",
+      "height": 2048,
+      "sha256": "9addaad0a480c7c866d5199b5cadc1f27f8838cc7a3ba2ffeef5eee57898eb0a",
+      "width": 2048
+    },
+    {
+      "bytes": 160101,
+      "camera_distance_applied": 0.8962262272834778,
+      "camera_distance_requested": 0.8962262272834778,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        0.0,
+        0.1121571809053421,
+        0.11814500391483307
+      ],
+      "camera_yaw": 1.5707963705062866,
+      "file": "side-view-assumed.png",
+      "height": 2048,
+      "sha256": "3076a3c0a2ef64d8aef231d665bdcdff12e27a69594cd168025be7ecf9ebcce9",
+      "width": 2048
+    },
+    {
+      "bytes": 129819,
+      "camera_distance_applied": 0.8962262272834778,
+      "camera_distance_requested": 0.8962262272834778,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        0.0,
+        0.1121571809053421,
+        0.11814500391483307
+      ],
+      "camera_yaw": 0.0,
+      "file": "front-view-assumed.png",
+      "height": 2048,
+      "sha256": "b2af45b1bf57a200c38f99a708be108350b4617a157d5bfe7c88e37814c58f2c",
+      "width": 2048
+    }
+  ],
+  "work_packet": "TW-24",
+  "slug": "tiliqua-rugosa",
+  "inspected_by_generator": false
+}
