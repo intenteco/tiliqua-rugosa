@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 228480,
-    "path": "\\\\?\\C:\\github\\eco-intent\\tiliqua-rugosa\\dist\\tiliqua-rugosa.10d",
+    "path": "\\/?/<workspace>/eco-intent\\tiliqua-rugosa/dist\\tiliqua-rugosa.10d",
     "sha256": "0bcd2dd824f0c82a1b2268ef88cbd1b79a62d82f0448c56bda24ff8e94f1bbc0"
   },
   "textures": {
