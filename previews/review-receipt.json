@@ -19,7 +19,7 @@
       0.1121571809053421,
       0.11814500391483307
     ],
-    "colors": "canonical-SurfaceReading",
+    "colors": "absent-renderer-default",
     "field_representation": "QuantizedMesh",
     "holo_segment_count": 32,
     "lighting": {
@@ -50,8 +50,8 @@
     "screen_space_ao_samples": 12,
     "screen_space_ao_strength": 0.75,
     "shadows_available": true,
-    "tangents": "absent-renderer-derived",
-    "texture_coordinates": "absent",
+    "tangents": "authored",
+    "texture_coordinates": "authored-UV01",
     "triangle_count": 14280,
     "vertex_count": 7242,
     "vertical_tan_half_fov": 0.4142135679721832
@@ -60,16 +60,19 @@
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 228480,
-    "path": "\\/?/<workspace>/eco-intent\\tiliqua-rugosa/dist\\tiliqua-rugosa.10d",
-    "sha256": "0bcd2dd824f0c82a1b2268ef88cbd1b79a62d82f0448c56bda24ff8e94f1bbc0"
+    "bytes": 2097536,
+    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\tiliqua-rugosa\\subd\\export\\tiliqua-rugosa-pbr.10d",
+    "sha256": "395aff03e6bb84df53ed8b236a01ebf569f546695c31ba1ed7080d1911bf93be"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "auto_discovered": false,
+    "requested": 0,
+    "resident": 0,
+    "status": "no external MAT4 textures referenced"
   },
   "views": [
     {
-      "bytes": 144896,
+      "bytes": 4809201,
       "camera_distance_applied": 0.8962262272834778,
       "camera_distance_requested": 0.8962262272834778,
       "camera_pitch": 0.2800000011920929,
@@ -81,11 +84,11 @@
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
       "height": 2048,
-      "sha256": "9addaad0a480c7c866d5199b5cadc1f27f8838cc7a3ba2ffeef5eee57898eb0a",
+      "sha256": "18c0e8579d112444e9d928be4537f4f1257a34c2353235eb2e9b9ea38d5bf486",
       "width": 2048
     },
     {
-      "bytes": 160101,
+      "bytes": 4817820,
       "camera_distance_applied": 0.8962262272834778,
       "camera_distance_requested": 0.8962262272834778,
       "camera_pitch": 0.11999999731779099,
@@ -97,11 +100,11 @@
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
       "height": 2048,
-      "sha256": "3076a3c0a2ef64d8aef231d665bdcdff12e27a69594cd168025be7ecf9ebcce9",
+      "sha256": "6bcf166e5365813388377217c8a328c04536397056640be80e91a3222f64f4b0",
       "width": 2048
     },
     {
-      "bytes": 129819,
+      "bytes": 4763053,
       "camera_distance_applied": 0.8962262272834778,
       "camera_distance_requested": 0.8962262272834778,
       "camera_pitch": 0.11999999731779099,
@@ -113,11 +116,8 @@
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
       "height": 2048,
-      "sha256": "b2af45b1bf57a200c38f99a708be108350b4617a157d5bfe7c88e37814c58f2c",
+      "sha256": "03b89c245d6b35c8480fbe58b5c157cd2305a14bbed466abf53427a48e0821f3",
       "width": 2048
     }
-  ],
-  "work_packet": "TW-24",
-  "slug": "tiliqua-rugosa",
-  "inspected_by_generator": false
+  ]
 }
