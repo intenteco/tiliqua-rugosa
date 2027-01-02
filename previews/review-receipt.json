@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1363200,
-    "path": "\\\\?\\C:\\github\\eco-intent\\tiliqua-rugosa\\dist\\tiliqua-rugosa-pbr.10d",
+    "path": "tiliqua-rugosa/dist/tiliqua-rugosa-pbr.10d",
     "sha256": "0bad8de3048e7c9dfbe2e58179db9269a26a135026ee0a93a8779b83c667f68f"
   },
   "textures": {
     "asset_key": "outputs/tiliqua-rugosa-pbr.10d",
     "auto_discovered": false,
-    "hmc_path": "C:\\github\\eco-intent\\tiliqua-rugosa\\dist\\tiliqua-rugosa.hmc",
+    "hmc_path": "tiliqua-rugosa/dist/tiliqua-rugosa.hmc",
     "hmc_sha256": "ad628b56cf6545444d360aed63a1db3834cdcdd53b1264bc19cad73520bd0532",
     "requested": 2,
     "resident": 2
